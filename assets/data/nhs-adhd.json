@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "feed": {
-    "last_attempted_at": "2026-12-16T02:15:15+00:00",
+    "last_attempted_at": "2026-12-16T17:07:50+00:00",
     "last_successful_at": "2026-12-15T01:28:18+00:00",
     "data_status": "review_required",
     "review_note": "Release discovery is unavailable and the last known publication is 111 days old; manual review is required",
